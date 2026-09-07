@@ -37,6 +37,8 @@ if __name__ == "__main__":
     # CLI interface for testing
     import asyncio
     
+import utils.transport
+import utils.session
     async def main():
         pipeline = AIAnalystPipeline()
         print("AI Analyst ML Pipeline initialized")
